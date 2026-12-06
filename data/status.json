@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:56:34.850Z",
+  "generatedAt": "2026-12-06T16:48:39.726Z",
   "totals": {
     "agentsOnline": 5,
     "leads": 688,
@@ -97,7 +97,7 @@
         },
         {
           "k": "Last scrape",
-          "v": "131d ago"
+          "v": "132d ago"
         }
       ],
       "trend": [
@@ -161,32 +161,32 @@
       "activity": [
         {
           "text": "Apollo: interior designer · Singapore → 3 leads",
-          "when": "131d ago",
+          "when": "132d ago",
           "status": "completed"
         },
         {
           "text": "Apollo: interior design · Singapore → 0 leads",
-          "when": "131d ago",
+          "when": "132d ago",
           "status": "completed"
         },
         {
           "text": "Apollo: business owner · Singapore → 25 leads",
-          "when": "131d ago",
+          "when": "132d ago",
           "status": "completed"
         },
         {
           "text": "Apollo: business owner · Singapore → 25 leads",
-          "when": "137d ago",
+          "when": "138d ago",
           "status": "completed"
         },
         {
           "text": "Apollo: financial advisors · Singapore → 18 leads",
-          "when": "137d ago",
+          "when": "138d ago",
           "status": "completed"
         },
         {
           "text": "Apollo: financial advisors · Singapore → scraping",
-          "when": "137d ago",
+          "when": "138d ago",
           "status": "scraping"
         }
       ]
