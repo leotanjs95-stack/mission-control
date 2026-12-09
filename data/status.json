@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:56:02.075Z",
+  "generatedAt": "2026-12-09T01:37:43.127Z",
   "totals": {
     "agentsOnline": 5,
     "leads": 688,
@@ -102,10 +102,6 @@
       ],
       "trend": [
         {
-          "date": "2026-11-25",
-          "count": 0
-        },
-        {
           "date": "2026-11-26",
           "count": 0
         },
@@ -156,6 +152,10 @@
         {
           "date": "2026-12-08",
           "count": 0
+        },
+        {
+          "date": "2026-12-09",
+          "count": 0
         }
       ],
       "activity": [
@@ -176,7 +176,7 @@
         },
         {
           "text": "Apollo: business owner · Singapore → 25 leads",
-          "when": "139d ago",
+          "when": "140d ago",
           "status": "completed"
         },
         {
